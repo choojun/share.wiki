@@ -2,11 +2,11 @@ Welcome to the share wiki!
 
 Programming:
 
-# [C/C++](C-and-C-Plus-Plus)
+* [C/C++](C-and-C-Plus-Plus)
 
 Linux 
 
-# [Linux in SSD drive](Linux-in-SSD-Drive)
-# [Linux command](Linux-Command)
-# [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
-# [Tomcat Administration](Tomcat-Administration)
+* [Linux in SSD drive](Linux-in-SSD-Drive)
+* [Linux command](Linux-Command)
+* [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
+* [Tomcat Administration](Tomcat-Administration)
