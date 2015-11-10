@@ -1,5 +1,3 @@
-### Tomcat Administration 
-
 To inform graphics code that there is no graphics console available, and to set tomcat with maximum 1024Mb memory in use. 
 
 ```
