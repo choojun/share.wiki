@@ -1,5 +1,8 @@
 # C/C++
 
+###  Replacement for header
+The replacement for direct.h and io.h. You also need to avoid duble includes, by removing them before build the C/C++ project.
+
 ```
 #ifdef _WIN32
 #include <winsock2.h>
