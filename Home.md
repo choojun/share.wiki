@@ -8,3 +8,4 @@ Linux
 
 1. [Linux in SSD drive](https://github.com/choojun/share/wiki/Linux-in-SSD-Drive)
 2. [Linux command](https://github.com/choojun/share/wiki/Linux-Command)
+3. [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
