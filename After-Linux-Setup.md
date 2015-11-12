@@ -71,8 +71,11 @@
 
  # For nice GUI (tested in 12.04)
  sudo apt-get install cairo-dock cairo-dock-plug-ins
+```
 
- # Enabling external monitor on Lenovo W530 with Nvidia Discrete Graphics and Ubuntu Linux 12.04 (non-nVidia driver)
+Thinkpad W530, Nvidia Discrete Graphics driver, and Ubuntu
+```
+ # Enabling external monitor on Lenovo W530 with Nvidia Discrete Graphics and Ubuntu 12.04 (non-nVidia driver)
  # http://blog.pearce.org.nz/2012/08/enabling-external-monitor-on-lenovo.html
  # Or this http://www.nvidia.com/object/unix.html
  1) Go to BIOS. Set Graphics Device to nVidia Optimus and OS auto detection to Disable. Virtualization turning to Disable.
@@ -98,8 +101,7 @@
  Note: Often deleting (or renaming if you don't want to delete) your ~/.gnome2/ or ~/.gconf/, or some other ~/.$config/ directories enables Ubuntu to re-init its settings and reconfigure correctly.
  Now everything should work with multi-monitor.
 
-Revert back to open source nouveau (driver for nvidia), check the supported nVidia card at http://www.nvidia.com/object/unix.html
-
+ #Revert back to open source nouveau (driver for nvidia), check the supported nVidia card at http://www.nvidia.com/object/unix.html
  sudo apt-get remove --purge nvidia-*
  sudo rm /etc/X11/xorg.conf #if file does not exit is OK# 
  sudo apt-get install nvidia-common ubuntu-desktop
