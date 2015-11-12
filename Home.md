@@ -7,6 +7,7 @@ Programming:
 Linux 
 
 * [Linux commands](Linux-Commands)
+* [After Linux Setup](After-Linux-Setup)
 * [Linux in SSD drive](Linux-in-SSD-Drive)
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
