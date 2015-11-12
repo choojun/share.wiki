@@ -218,3 +218,28 @@ testing after certs installation
  -bash-3.2$ 
 ```
 
+Update Python in Rocks Cluster
+```
+ # uncompress the downloaded the python2.7
+ tar xfvz python2.7.tar.gz
+ 
+ cd python2.7
+ run ./configure –prefix=/share/apps/python2.7 –with-threads –enable-shared
+ make
+ make install
+ create python27.sh in /etc/profile.d
+ if [ -d /share/apps/python2.7/bin ]; then
+ export PATH=/share/apps/python2.7/bin:$PATH
+ fi
+ 
+ create python27.conf in /etc/ld.so.conf.d
+ /share/apps/python2.7/lib
+ 
+ copy these files to all compute nodes:
+ say, we locate python27.sh and python27.conf in /share/apps
+ rocks run host "cp /share/apps/python27.sh /etc/profile.d"
+ rocks run host "cp /share/apps/python27.conf /etc/ld.so.conf.d/"
+ 
+ run ldconfig  on all nodes:
+ rocks run host ldconfig
+```
