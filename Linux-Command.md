@@ -101,18 +101,27 @@ Use dmg2img, rename the file extension from IMG to ISO, and Brasero will recogni
 ```
  tar -cjvf 111.tar.bz2 111/
  tar -czvf 111.tar.gz 111/
+ gzip -d 222.gz
+ gzip -d 333.Z
+ unzip test.zip
 ```
 
 ### File compressing
 ```
  tar xvf archive_name.tar
- gzip -d 222.gz
- gzip -d 333.Z
+ # To create a *.gz compressed file:
+ gzip test.txt
+ # To create a *.bz2 compressed file:
+ bzip2 test.txt
 ```
 
 ### Viewing compressed file
 ```
- $ tar tvf archive_name.tar
+ tar tvf archive_name.tar
+ # Display compression ratio of the compressed file using gzip -l
+ gzip -l *.gz
+ # View the contents of *.zip file (Without unzipping it):
+ unzip -l jasper.zip
 ```
 
 ### Zombie Process
