@@ -11,3 +11,4 @@ Linux
 * [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
+* [Gaussian 03: an electronic structure modeling application, and for more detail see URL http://www.gaussian.com/](Gaussian-03)
