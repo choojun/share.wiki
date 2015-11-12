@@ -1,5 +1,151 @@
 
 
+### AMD Redeon driver and Linux
+* ATI's site http://support.amd.com/us/gpudownload/Pages/index.aspx
+* Then once you have downloaded the driver open the folder that it is in.
+* Then open the terminal and type sudo nautilus you may need to type in your password.
+* Next drag the file in the root folder.
+* Right click in the file then select permissions next click on the make executable box.
+* Now double click on the file select run and follow the steps.
+* DO NOT ACTIVATE THE DRIVERS IN SYSTEM<ADMINISTRATION<HARDWARE DRIVERS! It will messes up the other driver you just installed.
+
+### Java Development Kit and Ubuntu
+```
+ 1. Make the bin file executeable:
+ chmod +x jdk-6u32-linux-x64.bin
+ 2. Extract the bin file:
+ ./jdk-6u32-linux-x64.bin
+ 3. Move extracted folder to this location:
+ sudo mv jdk1.6.0_32 /usr/lib/jvm/
+ 4. Install new java source in system:
+ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.6.0_45/bin/javac 1
+ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.6.0_45/bin/java 1
+ sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.6.0_45/bin/javaws 1
+ sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.6.0_45/jre/lib/amd64/libnpjp2.so 1
+ 
+ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8.0_05/bin/javac 1
+ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_05/bin/java 1
+ sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.8.0_05/bin/javaws 1
+ sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.8.0_05/jre/lib/amd64/libnpjp2.so 1
+ 5. Choose default java:
+ sudo update-alternatives --config javac
+ sudo update-alternatives --config java
+ sudo update-alternatives --config javaws
+ 6. Java version test:
+ java -version
+ 7. Verify the symlinks all point to the new java location:
+ ls -la /etc/alternatives/java*
+ 8. Web site for verification
+ http://www.java.com/en/download/installed.jsp?detect=jre
+```
+
+
+
+### Ubuntu 14.04
+```
+ xxx sudo apt-get install cdbs fakeroot dh-make dkms wget execstack libelfg0 module-assistant openssh-server mplayer mplayer-gui gecko-mediaplayer mencoder gimp youtube-dl vlc dia istanbul gtk-recordmydesktop latex2rtf texmaker latex2rtf texlive-science texlive-* gparted ffmpeg smplayer p7zip unrar patch firefox thunderbird ia32-libs gnome-session-flashback vim r-base subversion
+ xxx sudo apt-get install cdbs fakeroot dh-make dkms execstack libelfg0 module-assistant thunderbird gparted
+
+ sudo apt-get install openssh-server wget gimp youtube-dl vlc dia istanbul gtk-recordmydesktop patch firefox vim r-base subversion 
+ sudo apt-get install ngspice latex2rtf texmaker latex2rtf texlive-science texlive-* 
+ sudo apt-get install unace unrar zip unzip p7zip p7zip-full p7zip-rar sharutils unrar rar uudeview mpack arj cabextract file-roller libxine1-ffmpeg mencoder flac faac faad sox ffmpeg2theora libmpeg2-4 uudeview libmpeg3-1 mpeg3-utils mpegdemux mpeg2dec vorbis-tools id3v2 mpg321 mpg123 libflac++6 totem-mozilla icedax lame libmad0 libjpeg-progs libdvdread4 libdvdnav4 imagemagick 
+
+ # For development use
+ sudo apt-get install mysql-server
+ sudo apt-get install git
+ sudo apt-get install --no-install-recommends install maven2
+
+ # For Eclipse update
+ http://www.eclipse.org/downloads/packages/release/indigo/sr2
+
+ # For Gnome GUI (tested in 12.04)
+ gsettings set org.gnome.desktop.interface ubuntu-overlay-scrollbars false
+ gsettings set com.canonical.indicator.session show-real-name-on-panel true
+
+ # For Gnome GUI (tested in 14.04)
+ gsettings set com.canonical.desktop.interface scrollbar-mode normal
+ sudo apt-get install gnome-session-flashback
+
+ # Requirements for HOTBIT 0.1 & ASE 3.5.2
+ sudo apt-get install python-dev python-matplotlib python-scipy python-numpy libblas liblapack libblas-* liblapack-* libatlas-* mpich2 netcdf-bin fftw-dev gfortran python-scientific grace rasmol gnuplot python-pexpect python-vtk python-matplotlib python-gnuplot 
+
+ # For nice GUI (tested in 12.04)
+ sudo apt-get install cairo-dock cairo-dock-plug-ins
+
+ # Enabling external monitor on Lenovo W530 with Nvidia Discrete Graphics and Ubuntu Linux 12.04 (non-nVidia driver)
+ # http://blog.pearce.org.nz/2012/08/enabling-external-monitor-on-lenovo.html
+ # Or this http://www.nvidia.com/object/unix.html
+ 1) Go to BIOS. Set Graphics Device to nVidia Optimus and OS auto detection to Disable. Virtualization turning to Disable.
+ 2) Install Ubuntu or what ever you prefer.
+ 3) activate the Ubuntu partner repository and do a full dist-upgrade of your system. Reboot
+ 4) atm there is no repository for quantal!!! So I have installed the nvidia-current form ubuntu repo.
+ sudo add-apt-repository ppa:ubuntu-x-swat/x-updates
+ sudo apt-get update
+ sudo apt-get install nvidia-current 
+ 5) Create the /usr/share/X11/xorg.conf.d/10-nvidia-brightness.conf and fill whith the content like shown above. (If I hadn't this, my system was freezing on pressing [Fn]+[F8/F9])
+ sudo gedit /usr/share/X11/xorg.conf.d/10-nvidia-brightness.conf
+ Paste the following into the file:
+    Section "Device"
+        Identifier     "Device0"
+        Driver         "nvidia"
+        VendorName     "NVIDIA Corporation"
+        BoardName      "Quadro K2000M"
+        Option         "RegistryDwords" "EnableBrightnessControl=1"
+    EndSection
+ 6) Edit the /etc/default/grub and set the nox2apic as default boot parameter. Do update-grub.
+    GRUB_CMDLINE_LINUX_DEFAULT="nox2apic quiet splash"
+ 7) Go to BIOS. Change Graphics Device to Discrete. Os auto detection still stays at Disable! Now you can turn on the Virtualization. Safe all settings and boot in you Ubuntu.
+ Note: Often deleting (or renaming if you don't want to delete) your ~/.gnome2/ or ~/.gconf/, or some other ~/.$config/ directories enables Ubuntu to re-init its settings and reconfigure correctly.
+ Now everything should work with multi-monitor.
+
+Revert back to open source nouveau (driver for nvidia), check the supported nVidia card at http://www.nvidia.com/object/unix.html
+
+ sudo apt-get remove --purge nvidia-*
+ sudo rm /etc/X11/xorg.conf #if file does not exit is OK# 
+ sudo apt-get install nvidia-common ubuntu-desktop
+ sudo apt-get install --reinstall xserver-xorg-video-nouveau
+ sudo dpkg-reconfigure xserver-xorg
+```
+
+
+### Ubuntu 12.04
+```
+Logitech's Unifying mouse or keyboard
+
+ sudo add-apt-repository ppa:daniel.pavel/solaar
+ sudo apt-get update
+ sudo apt-get install solaar solaar-gnome3
+
+#For basic
+
+ sudo apt-get install cdbs fakeroot dh-make dkms wget execstack libelfg0 module-assistant openssh-server mplayer mplayer-gui gecko-mediaplayer mencoder gimp youtube-dl vlc dia istanbul gtk-recordmydesktop latex2rtf texmaker latex2rtf texlive-science texlive-* gparted ffmpeg smplayer p7zip unrar patch firefox thunderbird ia32-libs gnome-session-fallback vim r-base subversion
+```
+
+
+### UBuntu 11.10
+```
+ sudo apt-get install build-essential cdbs fakeroot dh-make debhelper debconf libstdc++6 dkms libqtgui4 wget execstack libelfg0 module-assistant ia32-libs subversion phython-dev openssh-server mplayer mplayer-gui gecko-mediaplayer mencoder vlc dia istanbul gtk-recordmydesktop latex2rtf texmaker latex2rtf texlive-science texlive-* gparted ffmpeg  gtkpod smplayer p7zip unrar libblas-dev liblapack-dev
+ sudo add-apt-repository ppa:ferramroberto/java
+ sudo apt-get update
+ sudo apt-get install sun-java6-jdk
+ sudo ufw enable
+ sudo allow 22
+ MPICH2 in UBuntu https://help.ubuntu.com/community/MpichCluster
+```
+
+
+### UBuntu 11.04
+```
+ sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
+ sudo apt-get update
+ sudo apt-get install sun-java6-jdk
+ sudo apt-get install firefox thunderbird  mplayer mplayer-gui gecko-mediaplayer mencoder vlc dia istanbul gtk-recordmydesktop latex2rtf texmaker latex2rtf texlive-science texlive-* gparted ffmpeg  gtkpod smplayer p7zip unrar
+ more at http://cinderbox.net/2011/04/03/to-do-list-after-installing-ubuntu-11-04-aka-natty-narwhal/
+ sudo ufw enable
+ sudo allow 22
+```
+
+
 ### Fedora 12
 ```
  sudo yum install yum-plugin-fastestmirror
