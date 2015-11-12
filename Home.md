@@ -15,5 +15,6 @@ Linux
 
 Linux Cluster Server
 
-* [Gaussian 03](Gaussian-03): an electronic structure modeling application, and for more detail see URL http://www.gaussian.com/
 * [Rocks Cluster](Rocks-Cluster): an open-source Linux cluster distribution that enables end users to easily build computational clusters, grid endpoints and visualization tiled-display walls.
+* [Gaussian 03 in Rocks Cluster](Gaussian-03): an electronic structure modeling application, and for more detail see URL http://www.gaussian.com/
+
