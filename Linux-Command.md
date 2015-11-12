@@ -53,3 +53,71 @@ nrg2iso image.nrg image.iso
 Use dmg2img, rename the file extension from IMG to ISO, and Brasero will recognise the image and let you to burn the disc. 
 
 
+### Enable auto-login in Fedora
+```
+ # at file gdm.conf
+ [daemon]
+ TimedLoginEnable=true
+ TimedLogin=choojun
+ TimedLoginDelay=3
+ # or at file /etc/gdm/gdm.schemas
+     <schema>
+       <key>daemon/AutomaticLoginEnable</key>
+       <signature>b</signature>
+       <default>false</default>
+     </schema>
+     <schema>
+       <key>daemon/AutomaticLogin</key>
+       <signature>s</signature>
+       <default></default>
+     </schema>
+     <schema>
+       <key>daemon/TimedLoginEnable</key>
+       <signature>b</signature>
+       <default>true</default>
+     </schema>
+     <schema>
+       <key>daemon/TimedLogin</key>
+       <signature>s</signature>
+       <default>choojun</default>
+     </schema>
+     <schema>
+       <key>daemon/TimedLoginDelay</key>
+       <signature>i</signature>
+       <default>3</default>
+     </schema>
+```
+
+### Cron Job in Linux
+```
+ # list existing job
+ crontab -l
+ # edit existing jon
+ crontab -e
+```
+
+### File compressing
+```
+ tar -cjvf 111.tar.bz2 111/
+ tar -czvf 111.tar.gz 111/
+ gzip -d 222.gz
+ gzip -d 333.Z
+```
+
+### Zombie Process
+```
+ see all zombie process
+ ps aux | awk '{ print $8 " " $2 }' | grep -w Z
+ kill all zombie process
+ kill -HUP `ps -A -ostat,ppid | grep -e '^[Zz]' | awk '{print $2}'`
+```
+
+### Disable IPv6 in Ubuntu 12.04
+```
+ # add below lines into /etc/sysctl.conf
+ net.ipv6.conf.all.disable_ipv6 = 1
+ net.ipv6.conf.default.disable_ipv6 = 1
+ net.ipv6.conf.lo.disable_ipv6 = 1
+ # restart the service
+ sudo sysctl -p
+```
