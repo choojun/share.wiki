@@ -4,6 +4,7 @@ Programming:
 
 * [Latex](Latex)
 * [C/C++](C-and-C-Plus-Plus)
+* Mathematica Activation URL  https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af
 
 Linux 
 
