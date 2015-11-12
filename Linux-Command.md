@@ -221,6 +221,13 @@ Use dmg2img, rename the file extension from IMG to ISO, and Brasero will recogni
  ls -F
 ```
 
+### cd command
+ # Use “cd -” to toggle between the last two directories
+ # Use “shopt -s cdspell” to automatically correct mistyped directory names on cd
+
+### 
+
+
 
 ### Disable IPv6 in Ubuntu 12.04
 ```
