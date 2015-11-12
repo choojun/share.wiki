@@ -4,7 +4,7 @@ Programming:
 
 * [Latex](Latex)
 * [C/C++](C-and-C-Plus-Plus)
-* Mathematica Activation URL for [USM student only](https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af)
+
 
 Linux 
 
@@ -38,3 +38,4 @@ Linux Cluster Server
 Etc
 
 * [DLink Network Storage](DLink-Network-Storage)
+* Mathematica Activation URL for [USM student only](https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af)
