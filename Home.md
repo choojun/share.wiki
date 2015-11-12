@@ -2,6 +2,7 @@ Welcome to the share wiki!
 
 Programming:
 
+* [Latex](Latex)
 * [C/C++](C-and-C-Plus-Plus)
 
 Linux 
