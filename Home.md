@@ -12,6 +12,7 @@ Linux
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
 * [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
+* [Adobe Flash Plugin in Fedora](Adobe-Flash-Plugin-in-Fedora)
 * [Webmin](http://doxfer.webmin.com/Webmin/Installation): a web-based application that simplifies the process of managing a Linux or Unix system
 * [USB Media for Fedora Installation](USB-Media-for-Fedora-Installation)
 * [Realplayer in Linux](Realplayer-in-Linux)
