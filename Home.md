@@ -10,6 +10,7 @@ Linux
 
 * [Linux commands](Linux-Commands)
 * [After Linux Setup](After-Linux-Setup)
+* [MySQL Administration](MySQL-Administration)
 * [Linux in SSD drive](Linux-in-SSD-Drive)
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
