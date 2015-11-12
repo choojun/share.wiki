@@ -6,8 +6,8 @@ Programming:
 
 Linux 
 
+* [Linux commands](Linux-Commands)
 * [Linux in SSD drive](Linux-in-SSD-Drive)
-* [Linux command](Linux-Command)
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
 * [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
