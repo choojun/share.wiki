@@ -12,6 +12,7 @@ Linux
 * [After Linux Setup](After-Linux-Setup)
 * [MySQL Administration](MySQL-Administration)
 * [Linux in SSD drive](Linux-in-SSD-Drive)
+* [VMware Administration](VMware-Administration)
 * [Tomcat Administration](Tomcat-Administration)
 * [Video and Audio Conversion](Video-and-Audio-Conversion)
 * [Adobe Air in Ubuntu](Adobe-Air-in-Ubuntu)
