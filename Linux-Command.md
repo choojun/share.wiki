@@ -40,13 +40,16 @@ cdrecord -v -dao dev=/dev/scd0 Fedora-13-x86_64-DVD.iso
  sudo umount -l /media/iso
 ```
 
-### Convert Bin/Cue Images to ISO Image using Linux Command
+### Creating ISO Image
+#### From Bin/Cue Images 
 ```
 bchunk IMAGE.bin IMAGE.cue IMAGE.iso
 ```
-### Convert Nero Images to ISO Image using Linux Command
+#### From Nero Images 
 ```
 nrg2iso image.nrg image.iso 
 ```
-### Convert DMG image to ISO image or burn into DVD
+#### From DMG image
 Use dmg2img, rename the file extension from IMG to ISO, and Brasero will recognise the image and let you to burn the disc. 
+
+
