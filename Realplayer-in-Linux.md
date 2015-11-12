@@ -1,4 +1,4 @@
-### Install realplayer inside 64bit linux
+### Install Realplayer inside 64-bit Linux
 ```
  # need following requirement at Ubuntu
  sudo apt-get install pax redhat-lsb
