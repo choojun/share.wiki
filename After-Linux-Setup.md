@@ -70,7 +70,7 @@
  sudo apt-get install python-dev python-matplotlib python-scipy python-numpy libblas liblapack libblas-* liblapack-* libatlas-* mpich2 netcdf-bin fftw-dev gfortran python-scientific grace rasmol gnuplot python-pexpect python-vtk python-matplotlib python-gnuplot 
 
  # Requirements for DFTB+ (wou / 7*p7yae3 / http://www.dftb-plus.info)
- sudo apt-get install gfortran gawk make liblapack-* libblas-* cpp python python-dev python-matplotlib python-scipy python-numpy libblas-* liblapack-* libatlas-* python-vtk python-matplotlib python-gnuplot netcdf-bin fftw-dev gfortran python-scientific grace rasmol gnuplot python-pexpect
+ sudo apt-get install gfortran gawk jmol openjdk-7-jdk make liblapack-* libblas-* cpp python python-dev python-matplotlib python-scipy python-numpy libblas-* liblapack-* libatlas-* python-vtk python-matplotlib python-gnuplot netcdf-bin fftw-dev gfortran python-scientific grace rasmol gnuplot python-pexpect
 
  # For nice GUI (tested in 12.04)
  sudo apt-get install cairo-dock cairo-dock-plug-ins
