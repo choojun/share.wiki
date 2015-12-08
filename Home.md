@@ -1,9 +1,8 @@
-Welcome to the share wiki!
 
 Publication
-[See Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 
-[http://www.informatik.uni-trier.de/~ley/pers/hn/t/Tan:Choo_Jun.html](See DBLP)
+1. [See Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
+2. [See DBLP](http://www.informatik.uni-trier.de/~ley/pers/hn/t/Tan:Choo_Jun.html)
 
 Grant and Fund
 
@@ -12,6 +11,12 @@ No.  | Project Title  | Role | Source | Duration | Allocation
 1 | An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - Wawasan Open University (WOU) | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector. | 2015-10-01 to 2018-10-30 | RM 194,421.05
 2 | A Soft Computing Modeling for Clustering | Co-researcher | 	Institute for Research and Innovation of WOU | 2015-07-01 to 2017-02-01 | RM 30,000 
 
+Useful links
+
+Top Journals and Conferences:
+
+1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
+2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
 
 
 Programming:
