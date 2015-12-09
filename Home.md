@@ -4,12 +4,12 @@ Publication
 1. [See Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 2. [See DBLP](http://www.informatik.uni-trier.de/~ley/pers/hn/t/Tan:Choo_Jun.html)
 
-Grant and Fund
+Project and Grant
 
-No.  | Project Title  | Role | Source | Duration | Allocation
+No.  | Project Title  | Role | Source of Fund
 ---------- | --------- | ----------- | --------- | ----------- | --------- 
-1 | An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - Wawasan Open University (WOU) | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector. | 2015-10-01 to 2018-10-30 | RM 194,421.05
-2 | A Soft Computing Modeling for Clustering | Co-researcher | 	Institute for Research and Innovation of WOU | 2015-07-01 to 2017-02-01 | RM 30,000 
+1 | An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment: 2015-10-01 to 2018-10-30 with RM 194,421.05 | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - Wawasan Open University (WOU) | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector. 
+2 | A Soft Computing Modeling for Clustering: 2015-07-01 to 2017-02-01 with RM 30,000 | Co-researcher | 	Institute for Research and Innovation of WOU  
 
 Useful links
 
