@@ -7,7 +7,11 @@ Publication
 Project
 
 Project Title  | Role | Source of Fund
----------- | --------- | ----------- | --------- | ----------- | --------- 
+---------- | --------- | ----------- 
+Mobile Desktop Grid (MDG) | |
+USM Extract | |
+Evolutionary Algorithm-Based Circuit Optimizer (Cmizer) | |
+Electronic Circuit Optimization System (ECO-System) | | 
 A Soft Computing Modeling for Clustering | Co-researcher | Institute for Research and Innovation of Wawasan Open University (WOU): <br />2015-07-01 to 2017-02-01 with RM 30,000
 An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - WOU | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector: <br />2015-10-01 to 2018-10-30 with RM 194,421.05 
 
