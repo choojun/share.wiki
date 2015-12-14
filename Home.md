@@ -6,14 +6,14 @@ Publication
 
 Project
 
-Project Title  | Role | Source of Fund
+Commencement Year: <br />Project Title  | Role | Source of Fund
 ---------- | --------- | ----------- 
-An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - WOU | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector: <br />2015-10-01 to 2018-10-30 with RM 194,421.05 
-A Soft Computing Modeling for Clustering | Co-researcher | Institute for Research and Innovation of Wawasan Open University (WOU): <br />2015-07-01 to 2017-02-01 with RM 30,000
-**E**lectronic **C**ircuit **O**ptimization **System** (ECO-System) <br /><br />For more details, please click [here](https://github.com/choojun/ecosystem/wiki) | | Self-funded, and supports from [Professor Dr. Lim Chee Peng](http://www.cs.usm.my/index.php/lim-chee-peng-prof-dr) and Dr. Neoh Siew Chin
-Evolutionary Algorithm-Based **C**ircuit Opti**mizer** (Cmizer)  <br /><br />For more details, please click [here](https://github.com/choojun/cmizer/wiki) | | 
-USM **Extract** <br /><br />For more details, please click [here](https://github.com/choojun/extract/wiki) | | Self-funded, and supports from [Professor Dr. Lim Chee Peng](http://www.cs.usm.my/index.php/lim-chee-peng-prof-dr) 
-**M**obile **D**esktop **G**rid (MDG) <br /><br />For more details, please click [here](https://github.com/choojun/mdg/wiki) | | Self-funded, and supports from [Associate Professor Dr. Chan Huah Yong](http://www.cs.usm.my/index.php/chan-huah-yong-assoc-prof-dr) 
+2015: <br />An effective Knowledge Map approach for production scheduling in a Lean manufacturing environment | Co-researcher in a collaboration works of Motorola Solutions - University of Science Malaysia (USM) - WOU | Collaborative Research in Engineering, Science and Technology (CREST), i.e., a non-profit company created by the industry, government and academia to drive the initiative to accelerate Malaysia’s electrical and electronics sector: <br />2015-10-01 to 2018-10-30 with RM 194,421.05 
+2015: <br />A Soft Computing Modeling for Clustering | Co-researcher | Institute for Research and Innovation of Wawasan Open University (WOU): <br />2015-07-01 to 2017-02-01 with RM 30,000
+2015: <br />**E**lectronic **C**ircuit **O**ptimization **System** ([ECO-System](https://github.com/choojun/ecosystem/wiki)) | | Self-funded, and supports from <br />[Professor Dr. Lim Chee Peng](http://www.cs.usm.my/index.php/lim-chee-peng-prof-dr) and Dr. Neoh Siew Chin
+2013: <br />Evolutionary Algorithm-Based **C**ircuit Opti**mizer** ([Cmizer](https://github.com/choojun/cmizer/wiki)) | | 
+2011: <br />USM [Extract](https://github.com/choojun/extract/wiki) | | Self-funded, and supports from <br />[Professor Dr. Lim Chee Peng](http://www.cs.usm.my/index.php/lim-chee-peng-prof-dr) 
+2009: <br />**M**obile **D**esktop **G**rid ([MDG](https://github.com/choojun/mdg/wiki)) | | Self-funded, and supports from <br />[Associate Professor Dr. Chan Huah Yong](http://www.cs.usm.my/index.php/chan-huah-yong-assoc-prof-dr) 
 
 Useful links
 
