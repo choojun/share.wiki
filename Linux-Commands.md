@@ -17,6 +17,9 @@ mkisofs -RJ -o image.iso /burndirectory/
 ```
 for target CD or DVD in sr0, check your drive number with command: sudo lshw -class disk
 ```
+# check your CD-ROM or DVD-ROM drive's with command (with CD/DVD inserted in the drive)
+df -k
+# creating the ISO file for entire CD/DVD in the drive
 sudo cat /dev/sr0 > /home/mitch/example.iso
 ```
 
