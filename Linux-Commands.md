@@ -250,3 +250,11 @@ Use dmg2img, rename the file extension from IMG to ISO, and Brasero will recogni
  # restart the service
  sudo sysctl -p
 ```
+
+### Enable the arrow keys, tab-complete in Ubuntu
+```
+ # Arrow keys, tab-complete not working after user is created using the following command
+ # useradd -m admin
+ # Fix it by issuing the following command
+ sudo chsh -s /bin/bash <username>
+```
