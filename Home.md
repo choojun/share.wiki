@@ -2,7 +2,7 @@
 Publication
 
 1. [See Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
-2. [See DBLP](http://www.informatik.uni-trier.de/~ley/pers/hn/t/Tan:Choo_Jun.html)
+2. [See DBLP](http://www.dblp.org/search/index.php?query=author:choo_jun_tan:)
 
 Project
 
