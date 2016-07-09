@@ -8,6 +8,11 @@ Name: LD_LIBRARY_PATH
 Value: /home/choojun/Downloads/dist_linux_x86_64/
 ```
 
+### Threads and available processors
+```
+int numberOfThreads_ = Runtime.getRuntime().availableProcessors() ;
+```
+
 ### GPU Programming and Java
 Be aware of the fact that CUDA/OpenCL will not automagically make computations faster. GPU programming is an art, and it can be very, very challenging to get it right. It is worth in noting that GPUs are well-suited only for certain kinds of computations.
 
