@@ -27,7 +27,7 @@ Compute bound refers to problems where the number of instructions is high compar
 **Note 3**: Suppose that reading/writing one data element from the "main" GPU memory has a latency of about 500 instructions....
 GPUs is data locality: always kept as close as possible to the GPU cores. GPUs have certain memory areas, i.e. referred to as "local memory" or "shared memory", that usually is only a few KB in size, but particularly efficient for data that is about to be involved in a computation.
 
-Threads in Java, with all the concurrency infrastructure, give the impression that we just have to split work and distribute it among several processors. On the other hand, GPU programming is an art. We encounter challenges on a much lower level with GOU programming: Occupancy, register pressure, shared memory pressure, memory coalescing ... just to name a few over here :D 
+Threads in Java, with all the concurrency infrastructure, give the impression that we just have to split work and distribute it among several processors. On the other hand, GPU programming is an art. We encounter challenges on a much lower level with GPU programming Occupancy, register pressure, shared memory pressure, memory coalescing ... just to name a few CUDA examples over here :D 
 
 In summary, when you have a data-parallel, compute-bound problem to solve, the GPU is the way to go. 
 
