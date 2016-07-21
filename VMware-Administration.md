@@ -1,3 +1,8 @@
+
+```
+ESXi 6.0.2 0H43H-4UK0Q-K8781-0A3U4-38Y34
+```
+
 ### To launch VMware Player VMs without GUI
 
 After the installation and suppose that the VM was created using VMware Player, to start a particular VM :
