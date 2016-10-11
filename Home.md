@@ -3,7 +3,8 @@ Publication
 
 1. [See Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 2. [See ORCID.org](http://orcid.org/0000-0003-1748-1544)
-2. [See DBLP](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun)
+3. [See DBLP](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun)
+4. [See Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/3315222)
 
 Project
 
