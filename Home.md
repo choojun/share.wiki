@@ -74,7 +74,6 @@ Statistical calculator
 
 Links 
 
-* Mathematica Activation URL for [USM student only](https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af)
 * [IEEE](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/Xplore/home.jsp)
 * [TEC](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/xpl/RecentIssue.jsp?punumber=4235)
 * [PAMI](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/xpl/RecentIssue.jsp?punumber=34)
@@ -83,17 +82,26 @@ Links
 * [EMCO](http://link.springer.com.ezproxy.lib.monash.edu.au/book/10.1007/978-3-642-37140-0)
 * [EJOR](http://www.sciencedirect.com.ezproxy.lib.monash.edu.au/science/journal/03772217)
 * [CVPR](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/xpl/conhome.jsp?punumber=1000147)
-* [Google Scholar](http://scholar.google.com.my/schhp)
 * [MonashLib](http://search.lib.monash.edu/primo_library/libweb/action/search.do?vid=MON)
 * [SpringLink](http://link.springer.com.ezproxy.lib.monash.edu.au/)
-* [Dictionary](http://dictionary.reference.com/)
-* [OxfordDic](http://www.oed.com.ezproxy.lib.monash.edu.au/)
-* [USMLib](http://www.lib.usm.my/equip-usm/custom/home.jsp)
-* [USM E-journals](http://atoz.ebsco.com/titles.asp?Id=3777&uc=Admin&sid=10425351&TabID=2)
-* [LaTex](http://en.wikibooks.org/wiki/LaTeX/)
-* [Math Symbols](http://en.wikipedia.org/wiki/Table_of_mathematical_symbols)
-* [Google Translate](http://translate.google.com.my/?hl=en&tab=wT#auto|zh-TW|)
 * [Science](http://www.sciencemag.org.ezproxy.lib.monash.edu.au/journals)
 * [Nature](http://www.nature.com.ezproxy.lib.monash.edu.au/nature/archive/index.html)
 * [Thomson Reuters JCR](https://jcr-incites-thomsonreuters-com.ezproxy.lib.monash.edu.au/JCRMasterSearchAction.action)
+
+ETC
+
+* [Google Scholar](http://scholar.google.com.my/schhp)
+* [Dictionary](http://dictionary.reference.com/)
+* [OxfordDic](http://www.oed.com.ezproxy.lib.monash.edu.au/)
+* [LaTex](http://en.wikibooks.org/wiki/LaTeX/)
+* [Math Symbols](http://en.wikipedia.org/wiki/Table_of_mathematical_symbols)
+* [Google Translate](http://translate.google.com.my/?hl=en&tab=wT#auto|zh-TW|)
 * [Exchange Rate](http://www.bnm.gov.my/index.php?ch=statistic&pg=stats_exchangerates)
+
+USM Links
+
+* [Thomson Reuters JCR at usm](https://jcr.incites.thomsonreuters.com/)
+* [USMLib](http://www.lib.usm.my/index.php/ms/)
+* [USM E-journals](http://atoz.ebsco.com/titles.asp?Id=3777&uc=Admin&sid=10425351&TabID=2)
+* Mathematica Activation URL for [USM student only](https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af)
+
