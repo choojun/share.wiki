@@ -6,7 +6,7 @@ Publication
 3. See DBLP [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 4. See [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/3315222)
 5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
-6. see [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
+6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 
 Project
 
