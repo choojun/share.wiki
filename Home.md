@@ -10,7 +10,7 @@ Publication
 
 Guideline
 
-See[Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
+1. See [Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
 
 Project
 
