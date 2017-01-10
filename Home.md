@@ -8,6 +8,10 @@ Publication
 5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 
+Guideline
+
+See[Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
+
 Project
 
 Commencement Year: <br />Project Title  | Role | Source of Fund
