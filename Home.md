@@ -7,6 +7,7 @@ Publication
 4. See [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/3315222)
 5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
+7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
 
 Guideline
 
