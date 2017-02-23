@@ -1,4 +1,5 @@
 ### Useful links 
+* Condor and Java application at URL http://research.cs.wisc.edu/htcondor/manual/v7.6/2_8Java_Applications.html
 * for GT4-WS setup on Rocks 4.2.1 at URL http://goc.pragma-grid.net/wiki/index.php/GT4_WSGRAM_on_Rocks
 * for PRAGMA VOMRS setup Rocks at URL http://goc.pragma-grid.net/wiki/index.php/PRAGMA_VOMRS_resource_site_setup_at_SDSC
 * for administrative guide: http://goc.pragma-grid.net/wiki/index.php/Resource_Site_Administrator_Guide
