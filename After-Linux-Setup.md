@@ -11,6 +11,12 @@
 
 ### Java Development Kit and Ubuntu
 ```
+ sudo add-apt-repository ppa:webupd8team/java
+ sudo apt-get update
+ sudo apt install oracle-java8-installer
+ 
+ or
+ 
  1. Make the bin file executeable:
  chmod +x jdk-6u32-linux-x64.bin
  2. Extract the bin file:
