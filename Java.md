@@ -1,6 +1,7 @@
 ### Top 16 Java Utility Classes 
 [Read this](http://www.programcreek.com/2015/12/top-10-java-utility-classes/).
 
+### [Read this](http://www.know.bi/blog/article) for the Weka plugins for PDI (Pentaho Data Integration): Scoring and Forecasting
 
 ### LD_LIBRARY_PATH and Eclipse
 ```
