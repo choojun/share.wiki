@@ -9,6 +9,12 @@ Publication
 6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
 
+KIV
+1. [AAOU Journal](https://mc.manuscriptcentral.com/aaouj)
+2. [IEEE Transactions on Learning Technologies](https://mc.manuscriptcentral.com/tlt-cs)
+3. [IEEE Transactions on Emerging Topics in Computing](https://mc.manuscriptcentral.com/tetc-cs)
+4. [IEEE Computational Intelligence Magazine](http://cis.ieee.org/ieee-computational-intelligence-magazine.html)
+
 Guideline
 
 1. See [Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
