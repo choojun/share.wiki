@@ -109,7 +109,7 @@ ETC
 * [OxfordDic](http://www.oed.com.ezproxy.lib.monash.edu.au/)
 * [LaTex](http://en.wikibooks.org/wiki/LaTeX/)
 * [Math Symbols](http://en.wikipedia.org/wiki/Table_of_mathematical_symbols)
-* [Google Translate](http://translate.google.com.my/?hl=en&tab=wT#auto|zh-TW|)
+* [Google Translate](http://translate.google.com.my/?hl=en#auto/zh-TW/)
 * [Exchange Rate](http://www.bnm.gov.my/index.php?ch=statistic&pg=stats_exchangerates)
 * [My YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 
