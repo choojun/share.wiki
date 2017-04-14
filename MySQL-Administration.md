@@ -3,6 +3,8 @@ Checking progress without disrupting the import
 If you’re loading large data files (say with half a billion rows) and want to check the progress, you definitely don’t want to use `SELECT COUNT(*) FROM table’. This query will degrade as the size of the table grows and slowdown the LOAD process. Instead you can query:
 
 mysql> SELECT table_rows FROM information_schema.tables WHERE table_name = 'table';
+
+source: http://derwiki.tumblr.com/post/24490758395/loading-half-a-billion-rows-into-mysql
 ```
 
 
