@@ -11,9 +11,7 @@ Publication
 
 KIV
 1. [AAOU Journal](https://mc.manuscriptcentral.com/aaouj)
-2. [IEEE Transactions on Learning Technologies](https://mc.manuscriptcentral.com/tlt-cs)
-3. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
-4. [IEEE Computational Intelligence Magazine](http://cis.ieee.org/ieee-computational-intelligence-magazine.html)
+2. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
 
 Guideline
 
