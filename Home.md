@@ -110,6 +110,7 @@ ETC
 * [Google Translate](http://translate.google.com.my/?hl=en#auto/zh-TW/)
 * [Exchange Rate](http://www.bnm.gov.my/index.php?ch=statistic&pg=stats_exchangerates)
 * [My YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
+* [Malaysia teaching permit](https://eipts.mohe.gov.my/eipts/)
 
 USM Links
 
