@@ -48,6 +48,44 @@
 
 ### Ubuntu 16.04
 ```
+sudo apt-get update
+sudo apt-get install apache2
+  sudo apache2ctl configtest
+  sudo nano /etc/apache2/apache2.conf 
+  Inside, at the bottom of the file, add a ServerName directive, pointing to your primary domain name. If you do not have a domain name associated with your server, you can use your server's public IP address
+  sudo apache2ctl configtest
+  sudo ufw app list
+  sudo ufw allow in "Apache Full"
+  sudo ufw app info "Apache Full"
+  http://your_server_IP_address 
+  You will see the default Ubuntu Apache web page, which is there for informational and testing purposes.
+
+sudo apt-get install mysql-server
+  During the installation, your server will ask you to select and confirm a password for the MySQL "root" user. This is an administrative account in MySQL that has increased privileges. Think of it as being similar to the root account for the server itself (the one you are configuring now is a MySQL-specific account, however). Make sure this is a strong, unique password, and do not leave it blank.
+  When the installation is complete, we want to run a simple security script that will remove some dangerous defaults and lock down access to our database system a little bit. Start the interactive script by running
+  mysql_secure_installation
+  You will be asked to enter the password you set for the MySQL root account. Next, you will be asked if you want to configure the VALIDATE PASSWORD PLUGIN. Warning: Enabling this feature is something of a judgment call. If enabled, passwords which don't match the specified criteria will be rejected by MySQL with an error. This will cause issues if you use a weak password in conjunction with software which automatically configures MySQL user credentials, such as the Ubuntu packages for phpMyAdmin. It is safe to leave validation disabled, but you should always use strong, unique passwords for database credentials. Answer y for yes, or anything else to continue without enabling. You'll be asked to select a level of password validation. Keep in mind that if you enter 2, for the strongest level, you will receive errors when attempting to set any password which does not contain numbers, upper and lowercase letters, and special characters, or which is based on common dictionary words.
+  For the rest of the questions, you should press Y and hit the Enter key at each prompt. This will remove some anonymous users and the test database, disable remote root logins, and load these new rules so that MySQL immediately respects the changes we have made.
+
+sudo apt-get install php libapache2-mod-php php-mcrypt php-mysql
+  In most cases, we'll want to modify the way that Apache serves files when a directory is requested. Currently, if a user requests a directory from the server, Apache will first look for a file called index.html. We want to tell our web server to prefer PHP files, so we'll make Apache look for an index.php file first. To do this, type this command to open the dir.conf file in a text editor with root privileges:
+  sudo nano /etc/apache2/mods-enabled/dir.conf
+  <IfModule mod_dir.c>
+    DirectoryIndex index.html index.cgi index.pl index.php index.xhtml index.htm
+  </IfModule>
+  <IfModule mod_dir.c>
+    DirectoryIndex index.php index.html index.cgi index.pl index.xhtml index.htm
+  </IfModule>
+
+sudo systemctl restart apache2
+sudo systemctl status apache2
+
+sudo apt-get install php-cli
+
+
+
+
+
 First completely uninstall the NVIDIA drivers which you have tried to install in your attempt before.
 
 Start the laptop, mark the Ubuntu entry in the GRUB boot menu and then press the E key.
