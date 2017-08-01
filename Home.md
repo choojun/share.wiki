@@ -111,6 +111,7 @@ ETC
 * [Exchange Rate](http://www.bnm.gov.my/index.php?ch=statistic&pg=stats_exchangerates)
 * [My YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 * [Malaysia teaching permit](https://eipts.mohe.gov.my/eipts/)
+* [Malaysia grants portal](http://mygrants.gov.my)
 
 USM Links
 
