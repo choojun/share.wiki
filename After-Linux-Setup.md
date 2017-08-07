@@ -81,11 +81,11 @@ sudo systemctl restart apache2
 sudo systemctl status apache2
 
 sudo apt-get install php-cli
+```
 
 
 
-
-
+### Ubuntu 16.04 and nVidia
 First completely uninstall the NVIDIA drivers which you have tried to install in your attempt before.
 
 Start the laptop, mark the Ubuntu entry in the GRUB boot menu and then press the E key.
@@ -120,9 +120,9 @@ sudo reboot
 Before you perform it, remove all NVIDIA software as described in step 1 and reinstall the drivers as described in step 2 after you have installed the new kernel and rebooted the operating system.
 
 Additional information : Boot into the BIOS to make sure that Secure Boot is disabled and that the NVIDIA graphics chip and NVIDIA Optimus are enabled (in some machines this option is available).
-```
 
-### Ubuntu 14.04
+
+### Ubuntu 14.04 
 ```
  xxx sudo apt-get install cdbs fakeroot dh-make dkms wget execstack libelfg0 module-assistant openssh-server mplayer mplayer-gui gecko-mediaplayer mencoder gimp youtube-dl vlc dia istanbul gtk-recordmydesktop latex2rtf texmaker latex2rtf texlive-science texlive-* gparted ffmpeg smplayer p7zip unrar patch firefox thunderbird ia32-libs gnome-session-flashback vim r-base subversion
  xxx sudo apt-get install cdbs fakeroot dh-make dkms execstack libelfg0 module-assistant thunderbird gparted
