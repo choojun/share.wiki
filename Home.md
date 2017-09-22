@@ -10,8 +10,7 @@ Publication
 7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
 
 KIV
-1. [AAOU Journal](https://mc.manuscriptcentral.com/aaouj)
-2. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
+1. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
 
 Guideline
 
