@@ -8,13 +8,7 @@ Publication
 5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
-
-KIV
-1. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
-
-Guideline
-
-1. See [Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
+8. see [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 
 Project
 
@@ -31,11 +25,11 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 
 Useful links
 
-Top Journals and Conferences:
+Journals and Conferences:
 
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
-
+3. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
 
 Programming:
 
@@ -78,11 +72,6 @@ Linux Cluster Server
 * Using Mathematica with Cluster resources, see http://reference.wolfram.com/mathematica/ParallelTools/tutorial/Overview.html
 * Virtual Gid Computing: a virtual grid computing using peer-to-peer approach, read more at URL http://boinc.berkeley.edu/trac/wiki/ProjectMain. Say u dun like cloud computing, and the alternative for u is this virtual grid computing. It is another option u can consider for **grepping** more resources. I come across this [Volunteer computing](http://boinc.berkeley.edu/trac/wiki/VolunteerComputing), BONIC (a opensource server that can be setup) at URL http://boinc.berkeley.edu/projects.php, and saw them hosted a few Quantum computing and Biology projects. It uses the [Virtual Campus Super computer Center](http://boinc.berkeley.edu/trac/wiki/VirtualCampusSupercomputerCenter) concept to gather more computational resources (including lab machines, desktop and laptops belonging to faculty, staff, and students, and home PCs belonging to university and the public). Those volunteers' machine just need to install the [client](http://boinc.berkeley.edu/download.php) and the BONIC server can "tab" their machine's resources (imaging during university's semester break, and they are **tabbing** all PC in main campus.... it is going to be a lot lot resources, hahaha!). **But i foresee one problem for those who are non-compueter science backgroud** where u need to write BONIC application in order to make use those **donated** resources regardless any operating system from volunteers. It supports [multi-thread](http://boinc.berkeley.edu/trac/wiki/AppMultiThread), and your program that require GPU (example [1](http://boinc.berkeley.edu/trac/wiki/AppCoprocessor) and [2](http://boinc.berkeley.edu/trac/wiki/CudaApps)) which all in C, or [Java](http://boinc.berkeley.edu/trac/wiki/JavaApps), [Fortran](http://boinc.berkeley.edu/trac/wiki/FortranApps) too! More important is your application can make use specifically Cuda or [OpenCL](http://boinc.berkeley.edu/trac/wiki/GPUApp). Once done yr program development, submit yr job ( example [simple Job](http://boinc.berkeley.edu/trac/wiki/SingleJob) or [remote Job](http://boinc.berkeley.edu/trac/wiki/RemoteJob) ) to BONIC server for execution. The requirement to setup a BONIC server is available at URL http://boinc.berkeley.edu/trac/wiki/ServerIntro. 
 
-Statistical calculator
-
-* [Meta Analysis Calculators](http://www.lyonsmorris.com/ma1/)
-* [Free Statistics Calculators](http://www.danielsoper.com/statcalc3/)
-
 Links 
 
 * [IEEE](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/Xplore/home.jsp)
@@ -98,6 +87,8 @@ Links
 * [Science](http://www.sciencemag.org.ezproxy.lib.monash.edu.au/journals)
 * [Nature](http://www.nature.com.ezproxy.lib.monash.edu.au/nature/archive/index.html)
 * [Thomson Reuters JCR](https://jcr-incites-thomsonreuters-com.ezproxy.lib.monash.edu.au/JCRMasterSearchAction.action)
+* [Meta Analysis Calculators](http://www.lyonsmorris.com/ma1/)
+* [Free Statistics Calculators](http://www.danielsoper.com/statcalc3/)
 
 ETC
 
@@ -108,7 +99,7 @@ ETC
 * [Math Symbols](http://en.wikipedia.org/wiki/Table_of_mathematical_symbols)
 * [Google Translate](http://translate.google.com.my/?hl=en#auto/zh-TW/)
 * [Exchange Rate](http://www.bnm.gov.my/index.php?ch=statistic&pg=stats_exchangerates)
-* [My YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
+* [Stephen's Thesis Development and Writing Tips](http://www.ccs.neu.edu/home/intille/teaching/advising/tips.htm)
 * [Malaysia teaching permit](https://eipts.mohe.gov.my/eipts/)
 * [Malaysia grants portal](http://mygrants.gov.my)
 
