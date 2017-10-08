@@ -1,5 +1,5 @@
 
-Publication
+## Publication
 
 1. See [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 2. See [ORCID.org](http://orcid.org/0000-0003-1748-1544)
@@ -10,7 +10,7 @@ Publication
 7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
 8. see [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 
-Project
+## Project
 
 Commencement Year: <br />Project Title  | Role | Source of Fund
 ---------- | --------- | ----------- 
@@ -23,22 +23,22 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 2011: <br />USM [Extract](https://github.com/choojun/extract/wiki) ![](https://github.com/choojun/share/blob/master/webimages/usmextract.gif) | Designer, developer and researcher | Self-funded, and supports from <br />Professor Dr. Lim Chee Peng 
 2009: <br />**M**obile **D**esktop **G**rid ([MDG](https://github.com/choojun/mdg/wiki)) ![](https://github.com/choojun/share/blob/master/webimages/mdg.png)| Designer, developer and researcher | Self-funded, and supports from <br />[Associate Professor Dr. Chan Huah Yong](http://www.cs.usm.my/index.php/chan-huah-yong-assoc-prof-dr) 
 
-Useful links
+## Useful links
 
-Journals and Conferences:
+### Journals and Conferences:
 
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
 3. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
 
-Programming:
+### Programming:
 
 * [Latex](Latex)
 * [C/C++](C-and-C-Plus-Plus)
 * [Java](Java)
 
 
-Linux 
+### Linux 
 
 * [Linux commands](Linux-Commands)
 * [After Linux Setup](After-Linux-Setup)
@@ -55,16 +55,16 @@ Linux
 * [USB Media for Fedora Installation](USB-Media-for-Fedora-Installation)
 * [Realplayer in Linux](Realplayer-in-Linux)
 
-Unix
+### Unix
 
 * [Solaris](Solaris)
 
-Etc
+### Etc
 
 * [DLink Network Storage](DLink-Network-Storage)
 * [Git](Git)
 
-Linux Cluster Server
+### Linux Cluster Server
 
 * [Rocks Cluster](Rocks-Cluster): an open-source Linux cluster distribution that enables end users to easily build computational clusters, grid endpoints and visualization tiled-display walls.
 * [Gaussian 03 in Rocks Cluster](Gaussian-03): an electronic structure modeling application, and for more detail see URL http://www.gaussian.com/
@@ -72,7 +72,7 @@ Linux Cluster Server
 * Using Mathematica with Cluster resources, see http://reference.wolfram.com/mathematica/ParallelTools/tutorial/Overview.html
 * Virtual Gid Computing: a virtual grid computing using peer-to-peer approach, read more at URL http://boinc.berkeley.edu/trac/wiki/ProjectMain. Say u dun like cloud computing, and the alternative for u is this virtual grid computing. It is another option u can consider for **grepping** more resources. I come across this [Volunteer computing](http://boinc.berkeley.edu/trac/wiki/VolunteerComputing), BONIC (a opensource server that can be setup) at URL http://boinc.berkeley.edu/projects.php, and saw them hosted a few Quantum computing and Biology projects. It uses the [Virtual Campus Super computer Center](http://boinc.berkeley.edu/trac/wiki/VirtualCampusSupercomputerCenter) concept to gather more computational resources (including lab machines, desktop and laptops belonging to faculty, staff, and students, and home PCs belonging to university and the public). Those volunteers' machine just need to install the [client](http://boinc.berkeley.edu/download.php) and the BONIC server can "tab" their machine's resources (imaging during university's semester break, and they are **tabbing** all PC in main campus.... it is going to be a lot lot resources, hahaha!). **But i foresee one problem for those who are non-compueter science backgroud** where u need to write BONIC application in order to make use those **donated** resources regardless any operating system from volunteers. It supports [multi-thread](http://boinc.berkeley.edu/trac/wiki/AppMultiThread), and your program that require GPU (example [1](http://boinc.berkeley.edu/trac/wiki/AppCoprocessor) and [2](http://boinc.berkeley.edu/trac/wiki/CudaApps)) which all in C, or [Java](http://boinc.berkeley.edu/trac/wiki/JavaApps), [Fortran](http://boinc.berkeley.edu/trac/wiki/FortranApps) too! More important is your application can make use specifically Cuda or [OpenCL](http://boinc.berkeley.edu/trac/wiki/GPUApp). Once done yr program development, submit yr job ( example [simple Job](http://boinc.berkeley.edu/trac/wiki/SingleJob) or [remote Job](http://boinc.berkeley.edu/trac/wiki/RemoteJob) ) to BONIC server for execution. The requirement to setup a BONIC server is available at URL http://boinc.berkeley.edu/trac/wiki/ServerIntro. 
 
-Links 
+### Links 
 
 * [IEEE](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/Xplore/home.jsp)
 * [TEC](http://ieeexplore.ieee.org.ezproxy.lib.monash.edu.au/xpl/RecentIssue.jsp?punumber=4235)
@@ -89,9 +89,6 @@ Links
 * [Thomson Reuters JCR](https://jcr-incites-thomsonreuters-com.ezproxy.lib.monash.edu.au/JCRMasterSearchAction.action)
 * [Meta Analysis Calculators](http://www.lyonsmorris.com/ma1/)
 * [Free Statistics Calculators](http://www.danielsoper.com/statcalc3/)
-
-ETC
-
 * [Google Scholar](http://scholar.google.com.my/schhp)
 * [Dictionary](http://dictionary.reference.com/)
 * [OxfordDic](http://www.oed.com.ezproxy.lib.monash.edu.au/)
@@ -103,7 +100,7 @@ ETC
 * [Malaysia teaching permit](https://eipts.mohe.gov.my/eipts/)
 * [Malaysia grants portal](http://mygrants.gov.my)
 
-USM Links
+### USM Links
 
 * [Thomson Reuters JCR at usm](https://jcr.incites.thomsonreuters.com/)
 * [USMLib](http://www.lib.usm.my/index.php/ms/)
