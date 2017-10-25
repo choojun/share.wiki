@@ -16,6 +16,6 @@ By completing these tasks, you have prepared you environment for the experiments
 
 
 ## References
-1. Official documentation of [Machine Learning Studio](https://docs.microsoft.com/en-us/azure/machine-learning/studio/) from Microsoft.
+1. Official documentation of the [Machine Learning Studio](https://docs.microsoft.com/en-us/azure/machine-learning/studio/) from Microsoft.
 2. [Microsoft Professional Program for Data Science track](https://academy.microsoft.com/en-us/tracks/data-science/), which is FREE and available online at edX.org.
 3. [Free eBooks from Microsoft Press](https://mva.microsoft.com/ebooks#9780735698178)
