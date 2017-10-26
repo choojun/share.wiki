@@ -1,4 +1,5 @@
 ### Useful links 
+* Rockscluster 6.2 documentation at URL http://central6.rocksclusters.org/roll-documentation/base/6.2/
 * Condor and Java application at URL http://research.cs.wisc.edu/htcondor/manual/v7.6/2_8Java_Applications.html
 * for GT4-WS setup on Rocks 4.2.1 at URL http://goc.pragma-grid.net/wiki/index.php/GT4_WSGRAM_on_Rocks
 * for PRAGMA VOMRS setup Rocks at URL http://goc.pragma-grid.net/wiki/index.php/PRAGMA_VOMRS_resource_site_setup_at_SDSC
