@@ -4,7 +4,7 @@
 1. See [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 2. See [ORCID.org](http://orcid.org/0000-0003-1748-1544)
 3. See DBLP [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
-4. See [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/3315222)
+4. See [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
 5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
