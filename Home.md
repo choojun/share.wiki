@@ -101,6 +101,11 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 * [Malaysia teaching permit](https://eipts.mohe.gov.my/eipts/)
 * [Malaysia grants portal](http://mygrants.gov.my)
 
+## Book
+* [Deep Learning - Ian Goodfellow, Yoshua Bengio and Aaron Courville](http://www.deeplearningbook.org/)
+* [Neural Networks and Deep Learning - Michael Nielsen](http://neuralnetworksanddeeplearning.com/)
+
+
 ### USM Links
 
 * [Thomson Reuters JCR at usm](https://jcr.incites.thomsonreuters.com/)
