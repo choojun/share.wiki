@@ -40,7 +40,7 @@ Threads in Java, with all the concurrency infrastructure, give the impression th
 In summary, when you have a data-parallel, compute-bound problem to solve, the GPU is the way to go. 
 
 
-### Boxplot in SVG file
+### Outout Boxplot in an SVG file
 As a Maven project, it requires the following libraries.
 ```
 <dependency>
