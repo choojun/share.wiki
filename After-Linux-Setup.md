@@ -81,6 +81,8 @@ sudo systemctl restart apache2
 sudo systemctl status apache2
 
 sudo apt-get install php-cli
+
+gsettings set org.gnome.nautilus.preferences default-folder-viewer 'list-view'
 ```
 
 
