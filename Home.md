@@ -8,7 +8,7 @@
 5. See ![Semantic Scholar](https://www.semanticscholar.org/img/favicon.png) [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
 6. See ![DBLP](http://dblp.dagstuhl.de/img/favicon.ico) [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 7. See ![Google Scholar](https://scholar.google.com.my/favicon-png.ico) [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
-8. see ![YouTube](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico) [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
+8. see ![YouTube](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png) [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 
 ## Project
 
