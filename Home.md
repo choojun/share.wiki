@@ -1,13 +1,13 @@
 
 ## Publication
 
-1. See [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
-2. See ![](https://orcid.org/sites/default/files/images/orcid_16x16.png) [ORCID.org](http://orcid.org/0000-0003-1748-1544)
-3. See DBLP [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
-4. See [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
-5. See [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
-6. See [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
-7. See [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
+1. See ![](https://orcid.org/sites/default/files/images/orcid_16x16.png) [ORCID.org](http://orcid.org/0000-0003-1748-1544)
+2. See ![Google Scholar](https://scholar.google.com.my/favicon-png.ico) [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
+3. See ![DBLP](http://dblp.dagstuhl.de/img/favicon.ico) [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
+4. See ![Semantic Scholar](https://www.semanticscholar.org/img/favicon.png) [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
+5. See ![Scopus](https://www.scopus.com/static/proteus-images/favicon.ico?ver=1.0) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
+6. See ![ResearchGate](https://c5.rgstatic.net/m/42134677640462/images/favicon/favicon-16x16.png) [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
+7. See ![ResearcherID](http://images.webofknowledge.com/WOKRS528R6/images/RID/r.ico) [ReseacherID](http://www.researcherid.com/rid/O-6251-2014)
 8. see [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 
 ## Project
