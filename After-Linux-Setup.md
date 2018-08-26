@@ -82,6 +82,8 @@ sudo systemctl status apache2
 
 sudo apt-get install php-cli
 
+sudo apt-get install furiusisomount
+
 gsettings set org.gnome.nautilus.preferences default-folder-viewer 'list-view'
 ```
 
