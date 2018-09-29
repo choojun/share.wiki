@@ -15,7 +15,7 @@
    * Click Browse and select the folder that is the root of the Maven project (probably contains the pom.xml file)
    * Click Next
    * Click Finish
-7. Run the webapp with steps as follows.
+7. Run/Re-run the webapp (for each modification on source codes and configuration files) with steps as follows.
    * Right-click the project's name in Eclipse
    * Choose Run As --> Run on Server
    * Choose Tomcat 7.0 --> Next --> Finish
