@@ -33,6 +33,8 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
 3. [JOECR](https://mc.manuscriptcentral.com/joecr)
 4. [ESWA](https://ees.elsevier.com/eswa/default.asp)
+5. [ASoC](https://ees.elsevier.com/asoc/default.asp)
+6. [NCAA](https://ncaa.editorialmanager.com/)
 
 ### Programming:
 
