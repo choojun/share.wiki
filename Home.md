@@ -31,7 +31,8 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
-3. [IEEE Transactions on Emerging Topics in Computational Intelligence](https://mc.manuscriptcentral.com/tetci-ieee)
+3. [JOECR](https://mc.manuscriptcentral.com/joecr)
+4. [ESWA](https://ees.elsevier.com/eswa/default.asp)
 
 ### Programming:
 
