@@ -35,6 +35,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 4. [ESWA](https://ees.elsevier.com/eswa/default.asp)
 5. [ASoC](https://ees.elsevier.com/asoc/default.asp)
 6. [NCAA](https://ncaa.editorialmanager.com/)
+7. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
 
 ### Programming:
 
