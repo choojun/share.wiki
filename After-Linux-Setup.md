@@ -130,6 +130,12 @@ Additional information : Boot into the BIOS to make sure that Secure Boot is dis
  sudo apt-get install openssh-server wget gimp youtube-dl vlc dia istanbul gtk-recordmydesktop patch firefox vim r-base subversion 
  sudo apt-get install ngspice latex2rtf texmaker latex2rtf texlive-science texlive-* 
  sudo apt-get install unace unrar zip unzip p7zip p7zip-full p7zip-rar sharutils unrar rar uudeview mpack arj cabextract file-roller mencoder flac faac faad sox ffmpeg2theora libmpeg2-4 uudeview mpeg3-utils mpegdemux mpeg2dec vorbis-tools id3v2 mpg321 mpg123 icedax lame libmad0 libjpeg-progs libdvdread4 libdvdnav4 imagemagick dos2unix
+
+ # For development use
+ sudo apt-get install mysql-server mysql-client mysql-workbench
+ sudo apt-get install git
+ sudo apt-get install maven
+
 ```
 
 ### Ubuntu 14.04
