@@ -133,6 +133,7 @@ Additional information : Boot into the BIOS to make sure that Secure Boot is dis
 
  # For development use
  sudo apt-get install mysql-server mysql-client mysql-workbench
+ # follow instructions here for the change of password https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04
  sudo apt-get install git
  sudo apt-get install maven
 
