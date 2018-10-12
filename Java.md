@@ -295,3 +295,66 @@ class SVGGraphics extends SVGGraphics2D
 }
 ```
 
+### MOA with ARFF file
+```
+import moa.classifiers.Classifier;
+import moa.classifiers.meta.PairedLearners;
+import moa.evaluation.LearningCurve;
+import moa.evaluation.WindowClassificationPerformanceEvaluator;
+import moa.streams.ArffFileStream;
+import moa.tasks.EvaluatePrequential;
+import weka.classifiers.bayes.NaiveBayes;
+
+public class MainTwo
+{
+	private static final String DEFAULT_INPUT_FILE = "elecNormNew.arff";
+
+	public static void main(String[] args)
+	{
+
+		// prepare classifier
+		Classifier prevClassClasifier = new PairedLearners();
+
+		// prepare input file for streaming evaluation
+		String arffFilePath = System.getenv("HOME") + "/" + DEFAULT_INPUT_FILE;
+		arffFilePath = "data/iris.arff";
+		ArffFileStream electricityArff = null;
+		try
+		{
+			electricityArff = new ArffFileStream(arffFilePath, -1);
+			electricityArff.prepareForUse();
+		}
+		catch (Exception e)
+		{
+			System.out.println("Problem with loading arff file. Quit the program");
+			System.exit(-1);
+		}
+
+		// prepare classification performance evaluator
+		WindowClassificationPerformanceEvaluator windowClassEvaluator = new WindowClassificationPerformanceEvaluator();
+		windowClassEvaluator.widthOption.setValue(1000);
+		windowClassEvaluator.prepareForUse();
+
+		// set EvaluatePrequential's parameter
+		int maxInstances = 1000000;
+		int timeLimit = -1;
+		int sampleFrequencyOption = 1000;
+
+		// do the learning and checking using evaluate-prequential technique
+		EvaluatePrequential ep = new EvaluatePrequential();
+		ep.instanceLimitOption.setValue(maxInstances);
+		ep.learnerOption.setCurrentObject(prevClassClasifier);
+		ep.streamOption.setCurrentObject(electricityArff);
+		ep.sampleFrequencyOption.setValue(sampleFrequencyOption);
+		ep.timeLimitOption.setValue(timeLimit);
+		ep.evaluatorOption.setCurrentObject(windowClassEvaluator);
+		ep.prepareForUse();
+
+		// do the task and get the result
+		LearningCurve le = (LearningCurve) ep.doTask();
+		System.out.println("Evaluate prequential using PreviousClassClassifier");
+		System.out.println(le);
+	}
+}
+```
+
