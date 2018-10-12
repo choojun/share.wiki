@@ -303,7 +303,6 @@ import moa.evaluation.LearningCurve;
 import moa.evaluation.WindowClassificationPerformanceEvaluator;
 import moa.streams.ArffFileStream;
 import moa.tasks.EvaluatePrequential;
-import weka.classifiers.bayes.NaiveBayes;
 
 public class MainTwo
 {
