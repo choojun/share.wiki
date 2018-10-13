@@ -306,22 +306,22 @@ import moa.tasks.EvaluatePrequential;
 
 public class MainTwo
 {
-	private static final String DEFAULT_INPUT_FILE = "elecNormNew.arff";
+	private static final String DEFAULT_INPUT_FILE = "iris_stream.arff";
 
 	public static void main(String[] args)
 	{
 
 		// prepare classifier
-		Classifier prevClassClasifier = new PairedLearners();
+		Classifier targetClasifier = new PairedLearners();
 
 		// prepare input file for streaming evaluation
 		String arffFilePath = System.getenv("HOME") + "/" + DEFAULT_INPUT_FILE;
-		arffFilePath = "data/iris.arff";
-		ArffFileStream electricityArff = null;
+		arffFilePath = "data/iris_stream.arff";
+		ArffFileStream myArffstream = null;
 		try
 		{
-			electricityArff = new ArffFileStream(arffFilePath, -1);
-			electricityArff.prepareForUse();
+			myArffstream = new ArffFileStream(arffFilePath, -1);
+			myArffstream.prepareForUse();
 		}
 		catch (Exception e)
 		{
@@ -342,8 +342,8 @@ public class MainTwo
 		// do the learning and checking using evaluate-prequential technique
 		EvaluatePrequential ep = new EvaluatePrequential();
 		ep.instanceLimitOption.setValue(maxInstances);
-		ep.learnerOption.setCurrentObject(prevClassClasifier);
-		ep.streamOption.setCurrentObject(electricityArff);
+		ep.learnerOption.setCurrentObject(targetClasifier);
+		ep.streamOption.setCurrentObject(myArffstream);
 		ep.sampleFrequencyOption.setValue(sampleFrequencyOption);
 		ep.timeLimitOption.setValue(timeLimit);
 		ep.evaluatorOption.setCurrentObject(windowClassEvaluator);
@@ -351,7 +351,7 @@ public class MainTwo
 
 		// do the task and get the result
 		LearningCurve le = (LearningCurve) ep.doTask();
-		System.out.println("Evaluate prequential using PreviousClassClassifier");
+		System.out.println("Evaluate prequential using targetClasifier");
 		System.out.println(le);
 	}
 }
