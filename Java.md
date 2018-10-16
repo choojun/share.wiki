@@ -297,26 +297,108 @@ class SVGGraphics extends SVGGraphics2D
 
 ### MOA with ARFF file
 ```
+import java.util.Date;
+
+import org.jfree.chart.ChartFactory;
+import org.jfree.chart.ChartPanel;
+import org.jfree.chart.JFreeChart;
+import org.jfree.chart.plot.CategoryPlot;
+import org.jfree.chart.plot.PlotOrientation;
+import org.jfree.data.category.DefaultCategoryDataset;
+import org.jfree.ui.ApplicationFrame;
+import org.jfree.ui.RefineryUtilities;
+
 import moa.classifiers.Classifier;
+import moa.classifiers.meta.AdaptiveRandomForest;
+import moa.classifiers.meta.LeveragingBag;
+import moa.classifiers.meta.OzaBagAdwin;
 import moa.classifiers.meta.PairedLearners;
+import moa.classifiers.meta.WEKAClassifier;
 import moa.evaluation.LearningCurve;
-import moa.evaluation.WindowClassificationPerformanceEvaluator;
 import moa.streams.ArffFileStream;
 import moa.tasks.EvaluatePrequential;
 
-public class MainTwo
+public class MainTwo extends ApplicationFrame
 {
-	private static final String DEFAULT_INPUT_FILE = "iris_stream.arff";
+	private static final long serialVersionUID = 1L;
 
-	public static void main(String[] args)
+	ChartPanel chartPanel = null;
+	JFreeChart jfreechart = null;
+	boolean withoutLegend = true;
+	boolean tooltips = true;
+	boolean urls = false;
+	int height = 400;
+	int width = 1600;
+
+	public MainTwo(String title)
 	{
+		super(title);
+		doIt();
 
-		// prepare classifier
-		Classifier targetClasifier = new PairedLearners();
+		jfreechart = ChartFactory.createLineChart(title, "Record",
+				"Accuracy Rate", this.createDataset(),
+				PlotOrientation.VERTICAL, withoutLegend, tooltips, urls);
+		jfreechart.getPlot().setBackgroundPaint(java.awt.Color.WHITE);;
+		((CategoryPlot) jfreechart.getPlot()).getRangeAxis().setRange(min, max);
 
+		chartPanel = new ChartPanel(jfreechart);
+		// chartPanel.setBackground( java.awt.Color.WHITE );
+		chartPanel.setPreferredSize(new java.awt.Dimension(width, height));
+		this.setContentPane(chartPanel);
+		this.pack();
+		RefineryUtilities.centerFrameOnScreen(this);
+		this.setVisible(true);
+	}
+
+	private void refreshChart(String title)
+	{
+		doIt();
+
+		chartPanel.removeAll();
+		chartPanel.revalidate(); // This removes the old chart
+		jfreechart = ChartFactory.createLineChart(title, "Record",
+				"Accuracy Rate", this.createDataset(),
+				PlotOrientation.VERTICAL, withoutLegend, tooltips, urls);
+		jfreechart.getPlot().setBackgroundPaint(java.awt.Color.WHITE);
+		((CategoryPlot) jfreechart.getPlot()).getRangeAxis().setRange(min, max);
+		chartPanel = new ChartPanel(jfreechart);
+		chartPanel.setPreferredSize(new java.awt.Dimension(width, height));
+		// chartPanel.add(chartPanel);
+		chartPanel.repaint(); // This method makes the new chart appear
+		this.setContentPane(chartPanel);
+		this.pack();
+		RefineryUtilities.centerFrameOnScreen(this);
+		this.setVisible(true);
+
+	}
+
+	private static final String DEFAULT_INPUT_FILE = "data/iris_stream.arff";
+
+	public static void main(String[] args) throws InterruptedException
+	{
+		MainTwo myObj = new MainTwo(DEFAULT_INPUT_FILE + ": results initialed on "
+				+ new Date());
+		long count = 0;
+		while (true)
+		{
+			Thread.sleep(4000);
+			count++;
+			myObj.refreshChart(DEFAULT_INPUT_FILE + ": results reloaded on "
+					+ new Date());
+			System.out.println("refreshing " + count);
+		}
+	}
+
+	// set EvaluatePrequential's parameter
+	int maxInstances = 1000000;
+	int timeLimit = -1;
+	int sampleFrequencyOption = 5;
+	
+	private void doIt()
+	{
 		// prepare input file for streaming evaluation
 		String arffFilePath = System.getenv("HOME") + "/" + DEFAULT_INPUT_FILE;
-		arffFilePath = "data/iris_stream.arff";
+		arffFilePath = DEFAULT_INPUT_FILE;
 		ArffFileStream myArffstream = null;
 		try
 		{
@@ -325,20 +407,51 @@ public class MainTwo
 		}
 		catch (Exception e)
 		{
-			System.out.println("Problem with loading arff file. Quit the program");
+			System.out
+					.println("Problem with loading arff file. Quit the program");
 			System.exit(-1);
 		}
+		
+		double[][] output = null;
+		Classifier targetClasifier = null;
+		
+		targetClasifier = new PairedLearners();
+		output = doWork(targetClasifier, myArffstream);
+		xValLp = output[0];
+		accValLp = output[1];
 
-		// prepare classification performance evaluator
-		WindowClassificationPerformanceEvaluator windowClassEvaluator = new WindowClassificationPerformanceEvaluator();
-		windowClassEvaluator.widthOption.setValue(1000);
-		windowClassEvaluator.prepareForUse();
-
-		// set EvaluatePrequential's parameter
-		int maxInstances = 1000000;
-		int timeLimit = -1;
-		int sampleFrequencyOption = 1000;
-
+		targetClasifier = new LeveragingBag();
+		output = doWork(targetClasifier, myArffstream);
+		xValLb = output[0];
+		accValLb = output[1];
+		
+		targetClasifier = new WEKAClassifier();
+		output = doWork(targetClasifier, myArffstream);
+		xValNbu = output[0];
+		accValNbu = output[1];
+		
+		targetClasifier = new AdaptiveRandomForest();
+		output = doWork(targetClasifier, myArffstream);
+		xValArf = output[0];
+		accValArf = output[1];
+		
+		targetClasifier = new OzaBagAdwin();
+		output = doWork(targetClasifier, myArffstream);
+		xValBa = output[0];
+		accValBa = output[1];
+		
+		System.out.println("found records in " + DEFAULT_INPUT_FILE
+				+ ": nearly " + xValLp.length * sampleFrequencyOption
+				+ ", " + xValLb.length * sampleFrequencyOption
+				+ ", " + xValNbu.length * sampleFrequencyOption
+				+ ", " + xValArf.length * sampleFrequencyOption
+				+ ", " + xValBa.length * sampleFrequencyOption
+				);
+		
+	}
+	
+	private double[][] doWork(Classifier targetClasifier, ArffFileStream myArffstream )
+	{
 		// do the learning and checking using evaluate-prequential technique
 		EvaluatePrequential ep = new EvaluatePrequential();
 		ep.instanceLimitOption.setValue(maxInstances);
@@ -346,14 +459,92 @@ public class MainTwo
 		ep.streamOption.setCurrentObject(myArffstream);
 		ep.sampleFrequencyOption.setValue(sampleFrequencyOption);
 		ep.timeLimitOption.setValue(timeLimit);
-		ep.evaluatorOption.setCurrentObject(windowClassEvaluator);
 		ep.prepareForUse();
 
 		// do the task and get the result
 		LearningCurve le = (LearningCurve) ep.doTask();
-		System.out.println("Evaluate prequential using targetClasifier");
-		System.out.println(le);
+		// System.out.println("Evaluate prequential using targetClasifier");
+		// System.out.println(le);
+
+		int size = le.numEntries();
+		double[] xValTemp = new double[size];
+		double[] accValTemp = new double[size];
+		for (int i = 0; i < size; i++)
+		{
+			xValTemp[i] = le.getMeasurement(i, 0);
+			accValTemp[i] = le.getMeasurement(i, 4);
+		}
+		double[][] result = new double[2][];
+		result[0] = xValTemp;
+		result[1] = accValTemp;
+		return result;
 	}
+
+	double[] xValLp = null;
+	double[] xValLb = null;
+	double[] xValNbu = null;
+	double[] xValArf = null;
+	double[] xValBa = null;
+	double[] accValLp = null;
+	double[] accValLb = null;
+	double[] accValNbu = null;
+	double[] accValArf = null;
+	double[] accValBa = null;
+	double min = 99.9999;
+	double max = 100.0;
+
+	private DefaultCategoryDataset createDataset()
+	{
+		DefaultCategoryDataset dataset = new DefaultCategoryDataset();
+
+		for (int i = 0; i < xValLp.length; i++)
+		{
+			if (this.accValLp[i] > max)
+				this.max = this.accValLp[i];
+			if (this.accValLp[i] < min)
+				this.min = this.accValLp[i];
+			dataset.addValue(this.accValLp[i], "PairedLearners", this.xValLp[i] + "");
+		}
+		
+		for (int i = 0; i < xValLb.length; i++)
+		{
+			if (this.accValLb[i] > max)
+				this.max = this.accValLb[i];
+			if (this.accValLb[i] < min)
+				this.min = this.accValLb[i];
+			dataset.addValue(this.accValLb[i], "LeveragingBag", this.xValLb[i] + "");
+		}
+		
+		for (int i = 0; i < xValNbu.length; i++)
+		{
+			if (this.accValNbu[i] > max)
+				this.max = this.accValNbu[i];
+			if (this.accValNbu[i] < min)
+				this.min = this.accValNbu[i];
+			dataset.addValue(this.accValNbu[i], "NaiveBayesUpdateable", this.xValNbu[i] + "");
+		}
+		
+		for (int i = 0; i < xValArf.length; i++)
+		{
+			if (this.accValArf[i] > max)
+				this.max = this.accValArf[i];
+			if (this.accValArf[i] < min)
+				this.min = this.accValArf[i];
+			dataset.addValue(this.accValArf[i], "AdaptiveRandomForest", this.xValArf[i] + "");
+		}
+		
+		for (int i = 0; i < xValBa.length; i++)
+		{
+			if (this.accValBa[i] > max)
+				this.max = this.accValBa[i];
+			if (this.accValBa[i] < min)
+				this.min = this.accValBa[i];
+			dataset.addValue(this.accValBa[i], "OzaBagAdwin", this.xValBa[i] + "");
+		}
+		return dataset;
+	}
+
 }
+
 ```
 
