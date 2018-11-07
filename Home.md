@@ -32,7 +32,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
 3. [JOECR](https://mc.manuscriptcentral.com/joecr)
-4. [ESWA](https://ees.elsevier.com/eswa/default.asp)
+4. [COIN](https://mc.manuscriptcentral.com/coin)
 5. [ASoC](https://ees.elsevier.com/asoc/default.asp)
 6. [NCAA](https://ncaa.editorialmanager.com/)
 7. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
