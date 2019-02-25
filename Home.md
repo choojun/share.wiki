@@ -37,6 +37,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 4. [IJPR](https://mc.manuscriptcentral.com/tprs)
 5. [JBR](https://ees.elsevier.com/jbr/default.asp)
 6. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
+7. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
 
 ### Programming:
 
