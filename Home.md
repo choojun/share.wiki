@@ -34,10 +34,11 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
 3. [ASoC](https://ees.elsevier.com/asoc/default.asp)
-4. [IJAMT](https://www.editorialmanager.com/jamt/)
-5. [JBR](https://ees.elsevier.com/jbr/default.asp)
-6. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
-7. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
+4. [NC](https://ees.elsevier.com/neucom/default.asp)
+5. [IJAMT](https://www.editorialmanager.com/jamt/)
+6. [JBR](https://ees.elsevier.com/jbr/default.asp)
+7. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
+8. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
 
 ### Programming:
 
