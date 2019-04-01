@@ -9,6 +9,7 @@
 6. See ![DBLP](http://dblp.dagstuhl.de/img/favicon.ico) [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 7. See ![Google Scholar](https://scholar.google.com.my/favicon-png.ico) [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 8. see ![YouTube](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png) [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
+9. see [Google Cloud Training](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
 
 ## Project
 
