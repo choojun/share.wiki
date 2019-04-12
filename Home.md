@@ -2,7 +2,7 @@
 ## Publication
 
 1. See ![](https://orcid.org/sites/default/files/images/orcid_16x16.png) [ORCID.org](http://orcid.org/0000-0003-1748-1544)
-2. See ![ResearcherID](http://images.webofknowledge.com/WOKRS528R6/images/RID/r.ico) [ReseacherID](http://www.researcherid.com/rid/O-6251-2014), [Publons](https://publons.com/researcher/1738326/choo-jun-tan/)
+2. See ![ResearcherID](https://publons.com/static/images/favicons/favicon.ico)[Publons](https://publons.com/researcher/1738326/choo-jun-tan/)
 3. See ![ResearchGate](https://c5.rgstatic.net/m/42134677640462/images/favicon/favicon-16x16.png) [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 4. See ![Scopus](https://www.scopus.com/static/proteus-images/favicon.ico?ver=1.0) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 5. See ![Semantic Scholar](https://www.semanticscholar.org/img/favicon.png) [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
