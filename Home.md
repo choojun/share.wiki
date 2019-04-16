@@ -38,8 +38,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 4. [NC](https://ees.elsevier.com/neucom/default.asp)
 5. [JETM](https://www.evise.com/profile/#/ENGTEC/login)
 6. [JBR](https://ees.elsevier.com/jbr/default.asp)
-7. [Bio-Inspired Computing Models and Algorithms](https://doi.org/10.1142/10119)
-8. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
+7. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
 
 ### Programming:
 
