@@ -110,6 +110,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 * [MBOT](https://www.mbot.org.my/secure/login/)
 * [Technology and Technical Accreditation Secretariat (TTAS) MBOT](http://e-papp.ttasmbot.org.my)
 * [MQA Forms](http://www.mqa.gov.my/portalmqav3/red/en/pubs_form.cfm)
+* [TZ](http://203.64.78.182/scaswebadmin/annoclaslist.aspx)
 
 ## Book
 * [Deep Learning - Ian Goodfellow, Yoshua Bengio and Aaron Courville](http://www.deeplearningbook.org/)
