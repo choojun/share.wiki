@@ -9,6 +9,7 @@
 6. See ![DBLP](http://dblp.dagstuhl.de/img/favicon.ico) [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 3. See ![ResearchGate](https://c5.rgstatic.net/m/42134677640462/images/favicon/favicon-16x16.png) [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 5. See ![Semantic Scholar](https://www.semanticscholar.org/img/favicon.png) [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
+11. See![LinkedIn](https://cdn2.iconfinder.com/data/icons/aquaticus/60%20X%2060/linkedin.png)[LinkedIn](https://www.linkedin.com/in/choojun)
 8. see ![YouTube](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png) [YouTube](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 9. see [Google Cloud Training](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
 
