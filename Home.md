@@ -5,7 +5,7 @@
 7. See ![Google Scholar](https://scholar.google.com.my/favicon-png.ico) [Google Scholar](http://scholar.google.com.my/citations?user=bSb37M8AAAAJ&hl=en)
 4. See ![Scopus](https://www.scopus.com/static/proteus-images/favicon.ico?ver=1.0) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55655843600)
 2. See ![ResearcherID](https://publons.com/static/images/favicons/favicon-64.png)[Publons](https://publons.com/researcher/1738326/choo-jun-tan/)
-10. See ![Mendeley](https://www.mendeley.com/)[Mendeley](https://www.mendeley.com/profiles/choo-jun-tan/)
+10. See ![Mendeley](https://static.mendeley.com/weblet-awareness/images/logo.svg)[Mendeley](https://www.mendeley.com/profiles/choo-jun-tan/)
 6. See ![DBLP](http://dblp.dagstuhl.de/img/favicon.ico) [DAGSTUHL](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun), [UNI-TRIER](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 3. See ![ResearchGate](https://c5.rgstatic.net/m/42134677640462/images/favicon/favicon-16x16.png) [ResearchGate](https://www.researchgate.net/profile/Choo_Tan2)
 5. See ![Semantic Scholar](https://www.semanticscholar.org/img/favicon.png) [Semantic Scholar](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
