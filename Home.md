@@ -8,7 +8,7 @@
 [![](http://dblp.dagstuhl.de/img/favicon.ico)](http://dblp.dagstuhl.de/pers/hd/t/Tan:Choo_Jun)
 [![](http://dblp.dagstuhl.de/img/favicon.ico)](http://dblp2.uni-trier.de/pers/hd/t/Tan:Choo_Jun)
 [![](https://explore.researchgate.net/plugins/servlet/themepress/brikitservlet/designs/themes/ResearchGate_brikit_theme_2014_11_18/images/Wiki+explore.png)](https://www.researchgate.net/profile/Choo_Tan2)
-[![](https://cdn-images-1.medium.com/max/218/1*lo0bvh3aYpL7nOJOqkyt-Q@2x.png)](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
+[![](https://www.semanticscholar.org/img/favicon.png)](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
 [![](https://content.linkedin.com/content/dam/me/about/LinkedIn_Icon.jpg.original.jpg)](https://www.linkedin.com/in/choojun)
 [![](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png)](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 [![](https://cloud.google.com/_static/images/cloud/icons/favicons/onecloud/super_cloud.png)](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
