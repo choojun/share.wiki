@@ -11,7 +11,7 @@
 [![](https://www.semanticscholar.org/img/favicon.png)](https://www.semanticscholar.org/author/Choo-Jun-Tan/32883699)
 [![](https://content.linkedin.com/content/dam/me/about/LinkedIn_Icon.jpg.original.jpg)](https://www.linkedin.com/in/choojun)
 [![](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png)](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
-[![](https://cloud.google.com/_static/images/cloud/icons/favicons/onecloud/super_cloud.png | width=48)](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
+[![](https://cloud.google.com/_static/images/cloud/icons/favicons/onecloud/super_cloud.png)](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
 
 ## Project
 
