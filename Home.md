@@ -36,7 +36,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 
 1. in [Evolutionary Computing](http://scholar.google.com.hk/citations?hl=en&view_op=search_venues&vq=Evolutionary+computing)
 2. in [Computer Vision and Pattern Recognition](http://scholar.google.com.hk/citations?view_op=top_venues&hl=en&vq=eng_computervisionpatternrecognition)
-4. [NC](https://ees.elsevier.com/neucom/default.asp)
+4. [TEC](https://mc.manuscriptcentral.com/tevc-ieee)
 6. [JBR](https://ees.elsevier.com/jbr/default.asp)
 7. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
 
