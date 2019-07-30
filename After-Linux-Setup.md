@@ -19,20 +19,24 @@
  
  1. Make the bin file executeable:
  chmod +x jdk-6u32-linux-x64.bin
- 2. Extract the bin file:
+ 2. Extract the bin / gz file:
  ./jdk-6u32-linux-x64.bin
+ tar -xzvf jdk-6u32-linux-x64.tar.gz
  3. Move extracted folder to this location:
  sudo mv jdk1.6.0_32 /usr/lib/jvm/
+ or
+ sudo mkdir -p /usr/lib/jvm
+ sudo mv ./jdk1.6.0_32 /usr/lib/jvm/
  4. Install new java source in system:
- sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.6.0_45/bin/javac 1
- sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.6.0_45/bin/java 1
- sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.6.0_45/bin/javaws 1
- sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.6.0_45/jre/lib/amd64/libnpjp2.so 1
+ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.6.0_32/bin/javac 1
+ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.6.0_32/bin/java 1
+ sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.6.0_32/bin/javaws 1
+ sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.6.0_32/jre/lib/amd64/libnpjp2.so 1
  
- sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8.0_05/bin/javac 1
- sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_05/bin/java 1
- sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.8.0_05/bin/javaws 1
- sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.8.0_05/jre/lib/amd64/libnpjp2.so 1
+ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8.0_221/bin/javac 1
+ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_221/bin/java 1
+ sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.8.0_221/bin/javaws 1
+ sudo update-alternatives --install /usr/lib/mozilla/plugins/mozilla-javaplugin.so mozilla-javaplugin.so /usr/lib/jvm/jdk1.8.0_221/jre/lib/amd64/libnpjp2.so 1
  5. Choose default java:
  sudo update-alternatives --config javac
  sudo update-alternatives --config java
