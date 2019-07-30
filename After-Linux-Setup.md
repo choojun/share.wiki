@@ -49,6 +49,15 @@
  http://www.java.com/en/download/installed.jsp?detect=jre
 ```
 
+### Maven3 and UBuntu
+```
+sudo apt-get purge maven maven2 maven3
+sudo apt-add-repository ppa:andrei-pozolotin/maven3
+sudo apt-get update
+sudo apt-get install maven3
+```
+
+
 
 ### Ubuntu 16.04
 ```
