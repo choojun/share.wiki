@@ -126,3 +126,5 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 * [USM E-journals](http://atoz.ebsco.com/titles.asp?Id=3777&uc=Admin&sid=10425351&TabID=2)
 * Mathematica Activation URL for [USM student only](https://user.wolfram.com/portal/requestAK/506f8a2585f11524c0d64de6d0589e4f427ba1af)
 
+### wou Links
+* [IBM Watson Studio Desktop](https://www.ibm.com/products/watson-studio-desktop/pricing) 
