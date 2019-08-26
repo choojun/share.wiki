@@ -117,6 +117,7 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 ## Book
 * [Deep Learning - Ian Goodfellow, Yoshua Bengio and Aaron Courville](http://www.deeplearningbook.org/)
 * [Neural Networks and Deep Learning - Michael Nielsen](http://neuralnetworksanddeeplearning.com/)
+* [Code of Predictive Analytics with TensorFlow](https://github.com/PacktPublishing/Predictive-Analytics-with-TensorFlow)
 
 
 ### USM Links
