@@ -41,7 +41,8 @@ Commencement Year: <br />Project Title  | Role | Source of Fund
 6. [NCA](https://www.editorialmanager.com/ncaa/default.aspx)
 7. [MTAP](https://www.editorialmanager.com/mtap/Default.aspx)
 8. [IJAIT](https://www.editorialmanager.com/ijait/)
-9. [ASOC](https://ees.elsevier.com/asoc/default.asp)
+9. [ASOC](https://ees.elsevier.com/asoc/)
+9. [IJMLC](https://www.editorialmanager.com/jmlc/)
 
 ### Programming:
 
