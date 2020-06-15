@@ -151,6 +151,35 @@ Additional information : Boot into the BIOS to make sure that Secure Boot is dis
  sudo apt-get install git
  sudo apt-get install maven
 
+ For Java development use
+ 1. Extract the bin / gz file:
+ tar -xzvf jdk-8u251-linux-x64.tar.gz
+ 2. Move extracted folder to this location:
+ sudo mkdir -p /usr/lib/jvm
+ sudo mv ./jdk1.8.0_251 /usr/lib/jvm/
+ 3. Install new java source in system:
+ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8.0_251/bin/javac 1
+ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_251/bin/java 1
+ sudo update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.8.0_251/bin/javaws 1
+ 4. Suppose that you have multiple version of Java, you may choose default java via commands:
+ sudo update-alternatives --config javac
+ sudo update-alternatives --config java
+ sudo update-alternatives --config javaws
+ 5. To know your version test:
+ java -version
+ javac -version
+ javaws -version
+ 5. Enable Java in a web browser (Google Chrome and Mozilla Firefox) on Ubuntu Linux, remore more at URL https://java.com/en/download/help/enable_browser_ubuntu.xml
+ For Mozilla Firefox
+ a. Create a directory called plugins if you do not have it. 
+ sudo mkdir -p /usr/lib/firefox-addons/plugins
+ b. Go to Mozilla plugins directory before you make the symbolic link.
+ sudo cd /usr/lib/firefox-addons/plugins
+ c. Create a symbolic link
+ sudo ln -s /usr/lib/jvm/jdk1.8.0_251/jre/lib/amd64/libnpjp2.so
+ d. Restart your browser and test it with URL https://java.com/en/download/testjava.jsp
+ 
+
 ```
 
 ### Ubuntu 18.04
