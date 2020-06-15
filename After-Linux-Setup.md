@@ -138,6 +138,21 @@ Before you perform it, remove all NVIDIA software as described in step 1 and rei
 
 Additional information : Boot into the BIOS to make sure that Secure Boot is disabled and that the NVIDIA graphics chip and NVIDIA Optimus are enabled (in some machines this option is available).
 
+
+### Ubuntu 20.04
+```
+ sudo apt-get install openssh-server wget gimp youtube-dl vlc dia istanbul recordmydesktop patch firefox vim r-base subversion 
+ sudo apt-get install ngspice latex2rtf texmaker latex2rtf texlive-science texlive-* 
+ sudo apt-get install unace unrar zip unzip p7zip p7zip-full p7zip-rar sharutils unrar rar uudeview mpack arj cabextract file-roller mencoder flac faac faad sox ffmpeg2theora libmpeg2-4 uudeview mpeg3-utils mpegdemux mpeg2dec vorbis-tools id3v2 mpg321 mpg123 icedax lame libmad0 libjpeg-progs libdvdread4 libdvdnav4 imagemagick dos2unix
+
+ # For development use
+ sudo apt-get install mysql-server mysql-client mysql-workbench
+ # follow instructions here for the change of password https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04
+ sudo apt-get install git
+ sudo apt-get install maven
+
+```
+
 ### Ubuntu 18.04
 ```
  sudo apt-get install openssh-server wget gimp youtube-dl vlc dia istanbul gtk-recordmydesktop patch firefox vim r-base subversion 
