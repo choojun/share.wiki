@@ -13,7 +13,7 @@
 [![](https://s.ytimg.com/yts/img/favicon_32-vflOogEID.png)](https://www.youtube.com/channel/UClZRxIwKOqbYVWntRAPA2xA)
 [![](https://cloud.google.com/_static/images/cloud/icons/favicons/onecloud/super_cloud.png)](https://google.qwiklabs.com/public_profiles/5f90c871-d406-4010-8f69-9fe1bec85992)
 
-## Project
+## Project - Please visit [LinkedIn](https://www.linkedin.com/in/choojun) for updated details.
 
 Commencement Year: <br />Project Title  | Role | Source of Fund
 ---------- | --------- | ----------- 
